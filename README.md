@@ -1,5 +1,7 @@
 # DIKWP Consciousness Science Lab V1
 
+Created by Yucong Duan (段玉聪).
+
 A standalone, offline-first educational prototype for consciousness science popularization, structured learning, theory comparison, synthetic experiment simulation, evidence literacy, and ethical boundary training.
 
 ## Core workflow
